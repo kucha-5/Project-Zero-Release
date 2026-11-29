@@ -1,20 +1,20 @@
 {
   "latestVersion": "50",
   "version": "50",
-  "gameBuild": "20261129-match3-polish",
-  "build": "20261129-match3-polish",
+  "gameBuild": "20261129-full-pc",
+  "build": "20261129-full-pc",
   "minimumLauncherVersion": "49.19.9",
   "downloadType": "single",
-  "downloadUrl": "https://github.com/kucha-5/Project-Zero-Release/releases/download/V50/ProjectZero_PC_Game_50_20261129_match3.zip",
-  "size": 98704347,
-  "sha256": "C431480A583E30E3DB7EF0D1B0FE09B0AB24949C856D503C1A211E8C7C717994",
+  "downloadUrl": "https://github.com/kucha-5/Project-Zero-Release/releases/download/V50/ProjectZero_PC_Game_50_20261129_full.zip",
+  "size": 188639920,
+  "sha256": "B31B301A79E56A87BDF846C2FBD38FAC472D2088DD73C7583228901C49639866",
   "parts": [],
   "updateLogZh": [
-    "消消乐体验优化。",
-    "基于 PC V50，保留现有游戏数据与目录结构。"
+    "完整同步当前游戏版本的主线、角色养成、任务活动、仓库、基建、晶体战争、战斗表现及资源。",
+    "保留 PC V50 版本号，以新构建号触发现有启动器更新。"
   ],
   "updateLogEn": [
-    "Match-3 experience polish.",
-    "Based on PC V50; existing game data and folder layout are preserved."
+    "Full game sync: story, operators, missions, events, inventory, base, Crystal War, combat presentation, and resources.",
+    "Keep PC V50 and use a new build ID for the existing launcher update flow."
   ]
 }
