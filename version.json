@@ -1,20 +1,20 @@
 {
   "latestVersion": "50",
   "version": "50",
-  "gameBuild": "20261129-full-pc",
-  "build": "20261129-full-pc",
+  "gameBuild": "20261129-pc-restored",
+  "build": "20261129-pc-restored",
   "minimumLauncherVersion": "49.19.9",
   "downloadType": "single",
-  "downloadUrl": "https://github.com/kucha-5/Project-Zero-Release/releases/download/V50/ProjectZero_PC_Game_50_20261129_full.zip",
-  "size": 188639920,
-  "sha256": "B31B301A79E56A87BDF846C2FBD38FAC472D2088DD73C7583228901C49639866",
+  "downloadUrl": "https://github.com/kucha-5/Project-Zero-Release/releases/download/V50/ProjectZero_PC_V50_20261129_Restored.zip",
+  "size": 205910034,
+  "sha256": "188131013EB2ACB7A69377D90C72326AE309AEB5A9967672541E161DBE43BEAE",
   "parts": [],
   "updateLogZh": [
-    "完整同步当前游戏版本的主线、角色养成、任务活动、仓库、基建、晶体战争、战斗表现及资源。",
-    "保留 PC V50 版本号，以新构建号触发现有启动器更新。"
+    "PC全量修复版：恢复新版大厅UI、Friendly、主线预设编队、晶体战争2.0及近期剧情、战斗和活动内容。",
+    "修正全量包误用旧主文件的问题，构建号 20261129-pc-restored。"
   ],
   "updateLogEn": [
-    "Full game sync: story, operators, missions, events, inventory, base, Crystal War, combat presentation, and resources.",
-    "Keep PC V50 and use a new build ID for the existing launcher update flow."
+    "Complete PC restoration: updated lobby UI, Friendly, story preset teams, Crystal War 2.0, recent story, combat and event content.",
+    "Corrected the stale main game source in the previous full package. Build 20261129-pc-restored."
   ]
 }
