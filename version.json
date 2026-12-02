@@ -16,5 +16,11 @@
   "updateLogEn": [
     "Reworked hit feedback, camera shake, and damage numbers.",
     "Improved combat transitions and input. Use a basic attack after a perfect dodge to counter."
-  ]
+  ],
+  "patchAsset": {
+    "baseBuild": "20261129-pc-restored",
+    "url": "https://github.com/kucha-5/Project-Zero-Release/releases/download/V57/ProjectZero_PC_V57_from_V50_patch.zip",
+    "sha256": "e07d5b5ce3a262d0b5851bd1a6050b70ea617dca101e1823ca7c70e261a946e4",
+    "size": 638831
+  }
 }
