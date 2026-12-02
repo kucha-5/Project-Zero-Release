@@ -1,20 +1,20 @@
 {
-  "latestVersion": "50",
-  "version": "50",
-  "gameBuild": "20261129-pc-restored",
-  "build": "20261129-pc-restored",
+  "latestVersion": "57",
+  "version": "57",
+  "gameBuild": "20261202-combat-presentation-2-v1",
+  "build": "20261202-combat-presentation-2-v1",
   "minimumLauncherVersion": "49.19.9",
   "downloadType": "single",
-  "downloadUrl": "https://github.com/kucha-5/Project-Zero-Release/releases/download/V50/ProjectZero_PC_V50_20261129_Restored.zip",
-  "size": 205910034,
-  "sha256": "188131013EB2ACB7A69377D90C72326AE309AEB5A9967672541E161DBE43BEAE",
+  "downloadUrl": "https://github.com/kucha-5/Project-Zero-Release/releases/download/V57/ProjectZero_PC_V57_CombatPresentation_20261201.zip",
+  "size": 205850819,
+  "sha256": "10EE351155D379E71581B9512EDE301D6AF49513D6126254593E444E6A7996D3",
   "parts": [],
   "updateLogZh": [
-    "PC全量修复版：恢复新版大厅UI、Friendly、主线预设编队、晶体战争2.0及近期剧情、战斗和活动内容。",
-    "修正全量包误用旧主文件的问题，构建号 20261129-pc-restored。"
+    "重制命中反馈、镜头震动和伤害数字。",
+    "优化战斗动作衔接与输入，极限闪避后可接普攻反击。"
   ],
   "updateLogEn": [
-    "Complete PC restoration: updated lobby UI, Friendly, story preset teams, Crystal War 2.0, recent story, combat and event content.",
-    "Corrected the stale main game source in the previous full package. Build 20261129-pc-restored."
+    "Reworked hit feedback, camera shake, and damage numbers.",
+    "Improved combat transitions and input. Use a basic attack after a perfect dodge to counter."
   ]
 }
